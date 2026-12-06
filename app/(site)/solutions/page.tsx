@@ -3,6 +3,7 @@ import Image from "next/image";
 import { ArrowRight, Check } from "lucide-react";
 import { JsonLd } from "@/components/json-ld";
 import MeroimsFeatureTabs from "@/components/meroims/feature-tabs";
+import MeroimsProductSuite from "@/components/meroims/product-suite";
 import { PageHero } from "@/components/page-hero";
 import { FlagshipBadge } from "@/components/meroims/flagship-badge";
 import { ButtonLink } from "@/components/ui/button-link";
@@ -24,7 +25,7 @@ import { Reveal } from "@/components/reveal";
 export const metadata: Metadata = {
   title: "Solutions — MeroIMS",
   description:
-    "MeroIMS, the flagship product of AK Research Lab: AI-powered inventory, VAT billing, sales, purchases, accounting, and reporting in one connected system.",
+    "MeroIMS, the flagship product family of AK Research Lab: AI cloud accounting, POS sales, MeroShop online commerce, MeroPMS project management, and AI agents in one connected platform.",
   alternates: { canonical: "/solutions" },
 };
 
@@ -134,6 +135,9 @@ export default function SolutionsPage() {
           </ul>
         </Container>
       </section>
+
+      {/* Product family: Accounting, POS, MeroShop, MeroPMS, AI Agents */}
+      <MeroimsProductSuite className="border-surface-line border-t" />
 
       {/* Features */}
       <section

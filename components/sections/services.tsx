@@ -51,11 +51,11 @@ const services: Service[] = [
     Icon: Sparkles,
     title: "AI-Powered Business Solutions",
     description:
-      "Software that combines automation, business workflows, analytics, and AI, including our flagship product, MeroIMS.",
+      "Software that combines automation, business workflows, analytics, and AI, delivered through our flagship MeroIMS product family.",
     capabilities: [
-      "Workflow automation",
-      "Business analytics and reporting",
-      "AI assistance built into everyday tools",
+      "AI cloud accounting and POS sales",
+      "MeroShop online commerce",
+      "MeroPMS project management and AI agents",
     ],
     cta: { label: "See MeroIMS", href: "/solutions" },
   },

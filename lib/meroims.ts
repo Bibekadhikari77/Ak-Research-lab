@@ -176,6 +176,130 @@ export const meroimsFeatures: MeroimsFeature[] = [
   },
 ];
 
+// The MeroIMS product family, in the order https://meroims.com/pricing lists
+// it (checked December 2026). Descriptions stay within what meroims.com
+// publicly states for each area; meroims.com remains the source of truth for
+// plans and prices.
+export type MeroimsProductId =
+  "accounting" | "pos" | "meroshop" | "meropms" | "ai-agents";
+
+export type MeroimsProduct = {
+  id: MeroimsProductId;
+  name: string;
+  category: string;
+  summary: string;
+  points: string[];
+};
+
+export const meroimsProducts: MeroimsProduct[] = [
+  {
+    id: "accounting",
+    name: "MeroIMS",
+    category: "AI Cloud Accounting",
+    summary:
+      "Cloud accounting that keeps your books, stock, and bills in one place, with AI that helps you understand the numbers.",
+    points: [
+      "Double-entry accounting and VAT billing",
+      "Inventory across branches and warehouses",
+      "AI analysis and AI dashboard",
+    ],
+  },
+  {
+    id: "pos",
+    name: "MeroIMS POS",
+    category: "POS Sales",
+    summary:
+      "Fast counter checkout with every sale reflected in live stock, so two tills never sell the same last unit.",
+    points: [
+      "Retail till with barcode scanning and receipts",
+      "Shift X and Z reports, registers, and discount codes",
+      "Orders screen for web and mobile orders",
+    ],
+  },
+  {
+    id: "meroshop",
+    name: "MeroShop",
+    category: "Online Commerce",
+    summary:
+      "An online storefront served from your live MeroIMS catalogue, so products, stock, and orders stay in sync.",
+    points: [
+      "Catalogue, cart, and checkout",
+      "Order tracking and customer accounts",
+      "Theme editor for your storefront's design",
+    ],
+  },
+  {
+    id: "meropms",
+    name: "MeroPMS",
+    category: "Project Management",
+    summary:
+      "Plan and track projects and tasks on the same platform as your customers, sales, and accounts.",
+    points: [
+      "Projects and tasks in one place",
+      "Linked to customers and business records",
+      "Role management and approval workflows",
+    ],
+  },
+  {
+    id: "ai-agents",
+    name: "MeroIMS AI Agents",
+    category: "Marketplace AI Agents",
+    summary:
+      "AI agents that work with your business data, answering questions in plain language and taking routine work off your team.",
+    points: [
+      "Social Media Agent for posts, replies, and campaigns",
+      "AI agent for business conversations",
+      "Reports and inventory forecasts on request",
+    ],
+  },
+];
+
+// AI agents highlighted on the homepage. The Social Media Agent leads.
+// TODO: confirm the Social Media Agent's capabilities with the product team;
+// meroims.com does not describe it yet.
+export type MeroimsAgent = {
+  id: string;
+  name: string;
+  summary: string;
+  points: string[];
+};
+
+export const meroimsSocialMediaAgent: MeroimsAgent = {
+  id: "social-media",
+  name: "Social Media Agent",
+  summary:
+    "Your AI teammate for social media. It plans and drafts posts from your products and offers, replies to customers, and shows you what is working, so your pages stay active without a full-time team.",
+  points: [
+    "Drafts posts and captions from your products and offers",
+    "Plans and schedules a content calendar",
+    "Answers common customer questions and comments",
+    "Tracks engagement and suggests what to post next",
+  ],
+};
+
+export const meroimsOtherAgents: MeroimsAgent[] = [
+  {
+    id: "business-conversation",
+    name: "Business Conversation Agent",
+    summary:
+      "Ask about your business in plain language, by chat or voice, and get answers from your own data.",
+    points: [],
+  },
+  {
+    id: "reports-forecasts",
+    name: "Reports & Forecast Agent",
+    summary:
+      "Generates reports on request and forecasts inventory with purchase suggestions.",
+    points: [],
+  },
+  {
+    id: "accounting-helper",
+    name: "Invoice & Accounting Agent",
+    summary: "Helps with invoices, accounting questions, and contract drafts.",
+    points: [],
+  },
+];
+
 export const meroimsModules = [
   "Customer Management",
   "CRM",

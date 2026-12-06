@@ -7,6 +7,7 @@ export const inquiryCategories = [
   { value: "research", label: "Research Collaboration" },
   { value: "software-engineering", label: "Software Engineering" },
   { value: "meroims-demo", label: "MeroIMS Demo" },
+  { value: "ai-agents", label: "MeroIMS AI Agents (Social Media Agent)" },
   { value: "other", label: "Other" },
 ] as const;
 

@@ -3,14 +3,16 @@ import Link from "next/link";
 import {
   ArrowRight,
   BarChart3,
+  Bot,
   Brain,
+  Calculator,
   Code2,
   FlaskConical,
+  FolderKanban,
   Network,
   ShoppingCart,
   Sparkles,
   Store,
-  UtensilsCrossed,
   type LucideIcon,
 } from "lucide-react";
 import { FlagshipBadge } from "@/components/meroims/flagship-badge";
@@ -157,11 +159,11 @@ export function ServicesHighlight() {
 }
 
 const productHighlights: { Icon: LucideIcon; label: string }[] = [
-  { Icon: BarChart3, label: "Inventory & accounting" },
-  { Icon: ShoppingCart, label: "VAT billing & POS" },
-  { Icon: UtensilsCrossed, label: "Restaurant" },
-  { Icon: Store, label: "E-commerce" },
-  { Icon: Sparkles, label: "AI Assistant" },
+  { Icon: Calculator, label: "MeroIMS — AI Cloud Accounting" },
+  { Icon: ShoppingCart, label: "MeroIMS POS — POS Sales" },
+  { Icon: Store, label: "MeroShop — Online Commerce" },
+  { Icon: FolderKanban, label: "MeroPMS — Project Management" },
+  { Icon: Bot, label: "MeroIMS AI Agents — Marketplace" },
 ];
 
 export function SolutionsHighlight() {
@@ -204,7 +206,7 @@ export function SolutionsHighlight() {
                 arrow
                 className="bg-emerald-600 shadow-none hover:bg-emerald-500"
               >
-                See MeroIMS features
+                See all MeroIMS products
               </ButtonLink>
               <ButtonLink
                 href={meroimsLinks.site}

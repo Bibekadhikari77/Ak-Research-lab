@@ -8,6 +8,7 @@ import {
   Cloud,
   Code2,
   Receipt,
+  Bot,
   Sparkles,
   Store,
   UtensilsCrossed,
@@ -25,7 +26,7 @@ const meroimsHighlights = [
   { Icon: Calculator, label: "Accounting" },
   { Icon: UtensilsCrossed, label: "Restaurant" },
   { Icon: Store, label: "Web store" },
-  { Icon: Sparkles, label: "AI assistant" },
+  { Icon: Bot, label: "AI agents" },
 ];
 
 const capabilities = [
@@ -53,6 +54,20 @@ export default function Hero() {
 
       <Container className="grid grid-cols-1 items-center gap-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.15fr)] lg:gap-12">
         <div className="animate-in fade-in slide-in-from-bottom-3 flex flex-col items-start gap-7 duration-700">
+          <Link
+            href="#ai-agents"
+            className="group inline-flex items-center gap-2 rounded-full border border-emerald-400/30 bg-emerald-400/10 py-1 pr-3 pl-1 text-sm text-emerald-100 transition-colors hover:border-emerald-300/50 hover:bg-emerald-400/15"
+          >
+            <span className="rounded-full bg-emerald-400 px-2 py-0.5 text-xs font-semibold text-slate-950">
+              New
+            </span>
+            <Sparkles aria-hidden="true" className="h-3.5 w-3.5" />
+            Meet the MeroIMS Social Media Agent
+            <ArrowRight
+              aria-hidden="true"
+              className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
+            />
+          </Link>
           <Eyebrow tone="dark">AI Research Lab · Kathmandu, Nepal</Eyebrow>
           <h1
             id="hero-title"

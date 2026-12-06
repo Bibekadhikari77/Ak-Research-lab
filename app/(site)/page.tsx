@@ -7,6 +7,7 @@ import {
   ServicesHighlight,
   SolutionsHighlight,
 } from "@/components/home/highlights";
+import AiAgentsHighlight from "@/components/home/ai-agents";
 import Hero from "@/components/sections/hero";
 import LatestPosts from "@/components/sections/latest-posts";
 import { meroimsLinks, siteConfig } from "@/lib/site-config";
@@ -42,6 +43,7 @@ export default function HomePage() {
     <>
       <JsonLd data={organization} />
       <Hero />
+      <AiAgentsHighlight />
       <AboutHighlight />
       <ServicesHighlight />
       <SolutionsHighlight />
